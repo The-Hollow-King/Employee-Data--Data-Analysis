@@ -93,7 +93,7 @@ It also displays two charts: **Age Distribution** and **Average Salary by Depart
 
 ## Known Limitations & Future Improvements
 
-- The most common age (`32`) is currently hard-coded in the print statement. It could be computed from the data (e.g. with `data["Age"].mode()`).
+- The frequently popping age "32", is because it was the average age and is placed where that data was missing
 - The salary chart is a histogram of department averages. A bar chart (department vs. average salary) would be clearer.
 - Mean lines are labelled but `plt.legend()` is not called, so the labels don't appear on the charts.
 - Possible extensions: salary trends by join year, outlier detection, and saving cleaned data to a new CSV.
